@@ -120,7 +120,10 @@ const Footer = () => {
           </div>
           <div className="col-12 col-sm-12 col-lg-4 col-md-12 text-left">
             <h4 className="font-white">Corporate Office</h4>
-            <div className="d-flex mb-3 text-left mt-4">
+            <div
+              className="d-flex mb-3 text-left mt-4 cursor"
+              onClick={() => window.open("https://www.google.com/maps/search/?api=1&query=Stallion+Ropes+Pvt.+Ltd.+360/A,+G.I.D.C+Chitra,+Bhavnagar-364004,+Gujrat,+India", "_blank", "noopener,noreferrer")}
+            >
               <img
                 src="/footer/location.svg"
                 alt="footer"
